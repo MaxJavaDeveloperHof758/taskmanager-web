@@ -7,6 +7,8 @@
     <file url="file://$PROJECT_DIR$/taskmanager-core/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/taskmanager-dao/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/taskmanager-dao/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/taskmanager-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/taskmanager-service/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/taskmanager-tests/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/taskmanager-tests/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/taskmanager-web/src/main/java" charset="UTF-8" />

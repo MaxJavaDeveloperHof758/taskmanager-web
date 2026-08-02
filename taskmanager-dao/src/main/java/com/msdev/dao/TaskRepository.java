@@ -9,7 +9,7 @@ public interface TaskRepository {
     Task save(Task task);
    Optional<Task> findById(Integer id);
    List<Task> findAll();
-   Task update(Task task);
+   boolean update(Task task);
    boolean deleteById(Integer id);
    boolean completeTask(Integer id);
 }
